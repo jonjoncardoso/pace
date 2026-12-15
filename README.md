@@ -10,7 +10,7 @@ We developed <picture><source media="(prefers-color-scheme: dark)" srcset="image
 
 ## What is in this repository
 
-To set up a tutor, you create a project in Claude or ChatGPT, add a few text files to it and share it with your students. One file is about how you teach, one is about how to respond to each kind of question, and there is one for each week. You can write them in three ways:
+To configure a tutor for your students, you create a project in Claude or ChatGPT and add a few text files to it. One file is about your teaching philosophy, one is about how to respond to each kind of question, and there is one for each week. You can write them in three ways:
 
 - **Get interviewed.** [`skills/pace/`](skills/pace/) is a skill, which is a folder of instructions that you add to Claude or to a coding tool such as Claude Code. You answer questions about your course, one at a time, and at the end you have the files to add to your project. See [how to install it](#install-the-skill).
 - **Write them yourself.** Read our [example course](skills/pace/example-course/), Programming with Data, then fill in the [blank templates](skills/pace/templates/).
