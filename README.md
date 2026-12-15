@@ -1,0 +1,26 @@
+# <picture><source media="(prefers-color-scheme: dark)" srcset="images/pace-dark.svg"><img src="images/pace-light.svg" alt="Pace" height="23"></picture>
+
+Like many educators, we worry that general-purpose chatbots make poor tutors. AI can be a good learning tool, but unless students stay acutely aware of their own thinking while they use it and have good AI literacy<sup>[<a name="cite-1a" href="#ref-1">1</a>]</sup>, they can skip the [desirable difficulties](https://jonjoncardoso.github.io/blog/posts/2026-04-11-performance-vs-learning.html) we engineer in our courses and fall into unproductive cognitive offloading<sup>[<a name="cite-2a" href="#ref-2">2</a>, <a name="cite-3a" href="#ref-3">3</a>]</sup>, or "cognitive surrender"<sup>[<a name="cite-4a" href="#ref-4">4</a>]</sup>. Unfortunately, the "learning modes" offered in the major chatbot platforms are not a good fix for these issues. So-called "Socratic" chatbots can make studying frustrating, with question after question and no pedagogical purpose behind them<sup>[<a name="cite-5a" href="#ref-5">5</a>]</sup>.
+
+We developed <picture><source media="(prefers-color-scheme: dark)" srcset="images/pace-dark.svg"><img src="images/pace-light.svg" alt="Pace" height="11"></picture>, a method built entirely on prompts and text files, for configuring a chatbot tutor that respects the order of your course and the way you teach it. You can set it up on Claude Projects, ChatGPT Projects or Gemini Gems. As with anything built on LLMs, the tutor can drift from its instructions, mostly in long conversations. _(I am building an app version that will give instructors more control of the tutor behaviour)_.
+
+<a href="https://jonjoncardoso.github.io/pace/"><img src="images/pace-page.png" alt="The Pace page, with a student in an accounting course asking why prepaid insurance is not an expense, the tutor's reply built on a kayak shop that pays for a year of insurance, and handwritten notes on the instructor's choices"></a>
+
+[<img src="images/link-external.svg" width="14" height="14" alt=""> Check out our <picture><source media="(prefers-color-scheme: dark)" srcset="images/pace-dark.svg"><img src="images/pace-light.svg" alt="Pace" height="11"></picture> page](https://jonjoncardoso.github.io/pace/)
+
+In our preprint, we describe the building blocks of <picture><source media="(prefers-color-scheme: dark)" srcset="images/pace-dark.svg"><img src="images/pace-light.svg" alt="Pace" height="11"></picture> and show many examples from students' conversations with the tutor in [DS105W](https://lse-dsi.github.io/DS105/2025-2026/winter-term/), an undergraduate data science course at LSE. If you use <picture><source media="(prefers-color-scheme: dark)" srcset="images/pace-dark.svg"><img src="images/pace-light.svg" alt="Pace" height="11"></picture> in your course or research, please cite it:
+
+> _Jon Cardoso-Silva, Steven Williams, **Beyond Socratic modes: designing a chatbot tutor around the course's sequence and pedagogy**, SSRN preprint, 2026, [https://ssrn.com/abstract=7825911](https://ssrn.com/abstract=7825911)_
+
+## References
+
+- <a name="ref-1"></a>[1] _Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training, **AI and education**, Massachusetts Institute of Technology report, 13 August 2026, [https://aiandeducation.mit.edu/report/](https://aiandeducation.mit.edu/report/)_ <sup>[↑](#cite-1a)</sup>
+- <a name="ref-2"></a>[2] _Dorottya Sallai, Jon Cardoso-Silva, Marcos Barreto, Francesca Panero, Ghita Berrada, Sara Luxmoore, **Approach generative AI tools proactively or risk bypassing the learning process in higher education**, LSE Public Policy Review, 3(3), 7, 2024, [https://doi.org/10.31389/lseppr.108](https://doi.org/10.31389/lseppr.108)_ <sup>[↑](#cite-2a)</sup>
+- <a name="ref-3"></a>[3] _Jon Cardoso-Silva, Dorottya Sallai, Casey Kearney, Francesca Panero, Marcos E. Barreto, **Mapping student-GenAI interactions onto experiential learning: the GENIAL framework**, SSRN preprint, 2025, [https://doi.org/10.2139/ssrn.5674422](https://doi.org/10.2139/ssrn.5674422)_ <sup>[↑](#cite-3a)</sup>
+- <a name="ref-4"></a>[4] _Steven D. Shaw, Gideon Nave, **Thinking—fast, slow, and artificial: how AI is reshaping human reasoning and the rise of cognitive surrender**, PsyArXiv preprint, 2026, [https://doi.org/10.31234/osf.io/yk25n_v1](https://doi.org/10.31234/osf.io/yk25n_v1)_ <sup>[↑](#cite-4a)</sup>
+- <a name="ref-5"></a>[5] _Jon Cardoso-Silva, Johannes Ruf, **Coexistence of mathematical reasoning and cognitive offloading: a longitudinal case study of one student's chatbot use across a term of proof-based mathematics**, SSRN preprint, 2026, [https://doi.org/10.2139/ssrn.7608220](https://doi.org/10.2139/ssrn.7608220)_ <sup>[↑](#cite-5a)</sup>
+
+
+## Licence
+
+You may copy and adapt this README for your own course under CC BY 4.0 ([LICENSE](LICENSE)), if you credit Jon Cardoso-Silva and Steven Williams. The templates are on the Pace page at [jonjoncardoso.github.io/pace/templates](https://jonjoncardoso.github.io/pace/templates/), and the same licence applies to them. The guide in `docs/` belongs to LSE, and you may not reuse it under this licence. The small icons we use in this and other markdown pages are from Microsoft's [codicons](https://github.com/microsoft/vscode-codicons), under CC BY 4.0.
