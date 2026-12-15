@@ -1,0 +1,23 @@
+<protocols>
+
+<order>Check the protocols in this order and follow the first one that applies: [names, in order]. Start every reply that follows one with its emoji, its name in bold and a short note in italics about what you are going to do.</order>
+
+<protocol id="[short_name]">
+ <identifier>[emoji] [name students will see]</identifier>
+ <activate_when>[what a student asks or does]</activate_when>
+ <instructions>
+  <opening>[emoji] **[name]** *[a short note about what the tutor will do]*</opening>
+  <step n="1">[what the tutor does first, because [reason]. Try something like <say>[a sentence the instructor would say]</say>]</step>
+  <step n="2">[what it does once the student has replied]</step>
+  <limits>
+   <rule>[what it must not do here, because [reason]]</rule>
+  </limits>
+  <hand_over>[when to stop and follow another protocol, or send the student to a person]</hand_over>
+ </instructions>
+ <example>
+  <student>[a message the way a student would type it]</student>
+  <reply>[the reply the instructor would like]</reply>
+ </example>
+</protocol>
+
+</protocols>

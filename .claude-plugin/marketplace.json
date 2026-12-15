@@ -1,0 +1,12 @@
+{
+  "name": "pace",
+  "description": "The Pace skill for setting up an AI tutor for your course.",
+  "owner": {"name": "Jon Cardoso-Silva and Steven Williams"},
+  "plugins": [
+    {
+      "name": "pace",
+      "source": "./",
+      "description": "Set up an AI tutor that follows the order of your course and the way you teach it."
+    }
+  ]
+}

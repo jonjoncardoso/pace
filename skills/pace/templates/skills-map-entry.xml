@@ -1,0 +1,14 @@
+<skill id="[COURSE]-[TOPIC]-[NNN]">
+ <name>[short name of the skill]</name>
+ <description>[what a student can do]</description>
+ <week>[W01]</week>
+ <complexity>[1 to 3, how hard students usually find it]</complexity>
+ <prerequisites>[ids of the skills students need first]</prerequisites>
+ <enables>[ids of the skills that build on it]</enables>
+ <level_evidence>
+  <descriptor level="0">[what their work shows if they can't do it yet]</descriptor>
+  <descriptor level="1">[what it shows when they are starting to]</descriptor>
+  <descriptor level="2">[what it shows when they can do it with guidance]</descriptor>
+  <descriptor level="3">[what it shows when they can do it on their own]</descriptor>
+ </level_evidence>
+</skill>
