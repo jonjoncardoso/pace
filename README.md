@@ -2,11 +2,21 @@
 
 Like many educators, we worry that general-purpose chatbots make poor tutors. AI can be a good learning tool, but unless students stay acutely aware of their own thinking while they use it and have good AI literacy<sup>[<a name="cite-1a" href="#ref-1">1</a>]</sup>, they can skip the [desirable difficulties](https://jonjoncardoso.github.io/blog/posts/2026-04-11-performance-vs-learning.html) we engineer in our courses and fall into unproductive cognitive offloading<sup>[<a name="cite-2a" href="#ref-2">2</a>, <a name="cite-3a" href="#ref-3">3</a>]</sup>, or "cognitive surrender"<sup>[<a name="cite-4a" href="#ref-4">4</a>]</sup>. Unfortunately, the "learning modes" offered in the major chatbot platforms are not a good fix for these issues. So-called "Socratic" chatbots can make studying frustrating, with question after question and no pedagogical purpose behind them<sup>[<a name="cite-5a" href="#ref-5">5</a>]</sup>.
 
-We developed <picture><source media="(prefers-color-scheme: dark)" srcset="images/pace-dark.svg"><img src="images/pace-light.svg" alt="Pace" height="11"></picture>, a method built entirely on prompts and text files, for configuring a chatbot tutor that respects the order of your course and the way you teach it. You can set it up on Claude Projects, ChatGPT Projects or Gemini Gems. As with anything built on LLMs, the tutor can drift from its instructions, mostly in long conversations. _(I am building an app version that will give instructors more control of the tutor behaviour)_.
+We developed <picture><source media="(prefers-color-scheme: dark)" srcset="images/pace-dark.svg"><img src="images/pace-light.svg" alt="Pace" height="11"></picture>, a method built entirely on prompts and text files, for configuring a chatbot tutor that respects the order of your course and the way you teach it. You can set it up on Claude Projects or ChatGPT Projects. As with anything built on LLMs, the tutor can drift from its instructions, mostly in long conversations. _(I am building an app version that will give instructors more control of the tutor behaviour)_.
 
 <a href="https://jonjoncardoso.github.io/pace/"><img src="images/pace-page.png" alt="The Pace page, with a student in an accounting course asking why prepaid insurance is not an expense, the tutor's reply built on a kayak shop that pays for a year of insurance, and handwritten notes on the instructor's choices"></a>
 
 [<img src="images/link-external.svg" width="14" height="14" alt=""> Check out our <picture><source media="(prefers-color-scheme: dark)" srcset="images/pace-dark.svg"><img src="images/pace-light.svg" alt="Pace" height="11"></picture> page](https://jonjoncardoso.github.io/pace/)
+
+## What is in this repository
+
+To set up a tutor, you create a project in Claude or ChatGPT, add a few text files to it and share it with your students. One file is about how you teach, one is about how to respond to each kind of question, and there is one for each week. You can write them in three ways:
+
+- **Get interviewed.** [`skills/pace/`](skills/pace/) is a skill, which is a folder of instructions that you add to Claude or to a coding tool such as Claude Code. You answer questions about your course, one at a time, and at the end you have the files to add to your project.
+- **Write them yourself.** Read our [example course](skills/pace/example-course/), Programming with Data, then fill in the [blank templates](skills/pace/templates/).
+- **Paste a prompt.** [Steven's guide for LSE staff](docs/lse-chatbot-tutor-guide.pdf) has three prompts that you can paste into a chatbot, with nothing to install. The interview grew out of them.
+
+Leave model answers and mark schemes out of the files. In a shared Claude project, for example, students can open them.
 
 In our preprint, we describe the building blocks of <picture><source media="(prefers-color-scheme: dark)" srcset="images/pace-dark.svg"><img src="images/pace-light.svg" alt="Pace" height="11"></picture> and show many examples from students' conversations with the tutor in [DS105W](https://lse-dsi.github.io/DS105/2025-2026/winter-term/), an undergraduate data science course at LSE. If you use <picture><source media="(prefers-color-scheme: dark)" srcset="images/pace-dark.svg"><img src="images/pace-light.svg" alt="Pace" height="11"></picture> in your course or research, please cite it:
 
@@ -23,4 +33,4 @@ In our preprint, we describe the building blocks of <picture><source media="(pre
 
 ## Licence
 
-You may copy and adapt this README for your own course under CC BY 4.0 ([LICENSE](LICENSE)), if you credit Jon Cardoso-Silva and Steven Williams. The templates are on the Pace page at [jonjoncardoso.github.io/pace/templates](https://jonjoncardoso.github.io/pace/templates/), and the same licence applies to them. The guide in `docs/` belongs to LSE, and you may not reuse it under this licence. The small icons we use in this and other markdown pages are from Microsoft's [codicons](https://github.com/microsoft/vscode-codicons), under CC BY 4.0.
+You may copy and adapt this README and the files in `skills/` for your own course under CC BY 4.0 ([LICENSE](LICENSE)), if you credit Jon Cardoso-Silva and Steven Williams. The guide in `docs/` belongs to LSE, and you may not reuse it under this licence. The small icons we use in this and other markdown pages are from Microsoft's [codicons](https://github.com/microsoft/vscode-codicons), under CC BY 4.0.
