@@ -12,11 +12,40 @@ We developed <picture><source media="(prefers-color-scheme: dark)" srcset="image
 
 To set up a tutor, you create a project in Claude or ChatGPT, add a few text files to it and share it with your students. One file is about how you teach, one is about how to respond to each kind of question, and there is one for each week. You can write them in three ways:
 
-- **Get interviewed.** [`skills/pace/`](skills/pace/) is a skill, which is a folder of instructions that you add to Claude or to a coding tool such as Claude Code. You answer questions about your course, one at a time, and at the end you have the files to add to your project.
+- **Get interviewed.** [`skills/pace/`](skills/pace/) is a skill, which is a folder of instructions that you add to Claude or to a coding tool such as Claude Code. You answer questions about your course, one at a time, and at the end you have the files to add to your project. See [how to install it](#install-the-skill).
 - **Write them yourself.** Read our [example course](skills/pace/example-course/), Programming with Data, then fill in the [blank templates](skills/pace/templates/).
-- **Paste a prompt.** [Steven's guide for LSE staff](docs/lse-chatbot-tutor-guide.pdf) has three prompts that you can paste into a chatbot, with nothing to install. The interview grew out of them.
+- **Paste a prompt.** [Steven Williams's guide for LSE staff](docs/lse-chatbot-tutor-guide.pdf) has three prompts that you can paste into a chatbot, with nothing to install. The interview grew out of them.
 
 Leave model answers and mark schemes out of the files. In a shared Claude project, for example, students can open them.
+
+## Install the skill
+
+### Claude, in a browser or the desktop app
+
+In Claude's menus, the skill is called a "plugin", and this GitHub page is the "marketplace" you get it from. It works on any plan.
+
+1. Open [Customize](https://claude.ai/customize) and go to **Plugins**.
+2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
+3. Paste `jonjoncardoso/pace`, the name of this page on GitHub, and add it.
+4. In the **Discover** tab, select Pace and click **Add**.
+5. In Settings > Capabilities, check that **Code execution and file creation** is on.
+6. Start a new conversation, attach your syllabus and type "Help me set up a tutor for my course".
+
+If you can't add it and your university manages your Claude account, ask the administrator to allow it.
+
+### Claude Code
+
+1. Run this in a terminal:
+
+   ```
+   claude plugin install pace --marketplace https://github.com/jonjoncardoso/pace.git
+   ```
+
+2. Open Claude Code in the folder with your syllabus and type "Help me set up a tutor for my course".
+
+### ChatGPT and Gemini
+
+We haven't tested the skill there yet. Paste the prompts from [Steven's guide](docs/lse-chatbot-tutor-guide.pdf) for now.
 
 In our preprint, we describe the building blocks of <picture><source media="(prefers-color-scheme: dark)" srcset="images/pace-dark.svg"><img src="images/pace-light.svg" alt="Pace" height="11"></picture> and show many examples from students' conversations with the tutor in [DS105W](https://lse-dsi.github.io/DS105/2025-2026/winter-term/), an undergraduate data science course at LSE. If you use <picture><source media="(prefers-color-scheme: dark)" srcset="images/pace-dark.svg"><img src="images/pace-light.svg" alt="Pace" height="11"></picture> in your course or research, please cite it:
 
